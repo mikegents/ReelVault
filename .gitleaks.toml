@@ -1,0 +1,7 @@
+# gitleaks configuration: default rules plus ReelVault-specific allowlists.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Placeholder values in docs and the example env file"
+paths = ['''\.env\.example$''']
